@@ -1,0 +1,86 @@
+:root{
+  --bg:#f7fafc;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#0ea5a4;
+  --accent-2:#0f766e;
+  --glass: rgba(255,255,255,0.6);
+  --radius:16px;
+  --max-w:1200px;
+  --gap:24px;
+  --shadow: 0 8px 30px rgba(2,6,23,0.08);
+  color-scheme: light;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+
+body{
+  margin:0;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  background:linear-gradient(180deg,#f6fbfb 0%,var(--bg) 100%);
+  color:#0f172a;
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+  padding:32px 18px;
+  display:flex;
+  justify-content:center;
+}
+
+.container{width:100%;max-width:var(--max-w)}
+
+/* Header */
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{
+  width:56px;height:56px;border-radius:12px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:flex;align-items:center;justify-content:center;
+  color:white;font-weight:700;font-size:18px;box-shadow:var(--shadow)
+}
+.hotel-name{font-weight:800}
+.nav{display:flex;gap:18px;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.btn{
+  background:var(--accent);color:#ffffff;
+  padding:10px 16px;border-radius:12px;text-decoration:none;
+  font-weight:700;box-shadow:0 6px 20px rgba(14,165,164,0.18);
+  border:none;cursor:pointer;
+}
+.icon-btn{display:none;cursor:pointer}
+.toggle{display:flex;align-items:center;gap:6px}
+.small{font-size:12px}
+.muted{color:var(--muted)}
+
+/* Page Titles */
+.page-title{margin-bottom:24px}
+.page-title h1{margin:0;font-size:28px}
+.page-title p{margin:4px 0 0 0}
+
+/* Grid Cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{
+  background:var(--card);padding:18px;border-radius:14px;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;
+}
+.card img{width:100%;border-radius:12px;}
+.room-img{height:160px;border-radius:10px;background-size:cover;background-position:center;margin-bottom:12px}
+.view{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.view img{width:100%;border-radius:12px}
+.fade-up{opacity:0;transform:translateY(20px);animation:fadeUp 0.6s forwards;animation-delay:0.2s}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+
+/* Forms */
+form input, form select, form textarea{
+  padding:10px;border-radius:10px;
+  border:1px solid #e6eef0;background:transparent;width:100%;
+}
+form textarea{resize:none}
+form button{margin-top:8px}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero, .grid, .view{grid-template-columns:1fr}
+  .icon-btn{display:block}
+  .nav{display:none;flex-direction:column;gap:12px}
+}

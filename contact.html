@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Duco Hotel — Contact</title>
+  <link rel="stylesheet" href="hotel.css">
+</head>
+<body>
+  <div class="container" id="page">
+    <header>
+      <div class="brand"><div class="logo">DH</div><div class="hotel-name">DUCO HOTEL</div></div>
+      <nav class="nav" id="mainNavContact">
+        <a href="hotel.html">Home</a>
+        <a href="room.html">Rooms</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="view.html">View</a>
+        <a href="contact.html">Contact</a>
+        <button class="btn" id="bookNowContact">Book Now</button>
+      </nav>
+      <button class="icon-btn mobile-toggle" id="navToggleContact">☰</button>
+      <div class="toggle">
+        <label for="themeToggleContact" class="small muted">Did you like it</label>
+        <input id="themeToggleContact" type="checkbox">
+      </div>
+    </header>
+
+    <main>
+      <section class="page-title fade-up">
+        <h1>Contact Us</h1>
+        <p class="muted">Have questions or need assistance? Reach out to us!</p>
+      </section>
+
+      <section class="fade-up">
+        <div class="grid">
+          <article class="card">
+            <h3>Our Location</h3>
+            <p>123 Ocean Road, Beach City</p>
+            <p>Phone: +252 090 729 2855</p>
+            <p>Email: info@ducohotel.com</p>
+          </article>
+          <article class="card">
+            <h3>Send a Message</h3>
+            <form id="contactForm">
+              <input type="text" name="name" placeholder="Your name" required>
+              <input type="email" name="email" placeholder="Your email" required>
+              <input type="tel" name="phone" placeholder="Phone (optional)">
+              <textarea name="message" placeholder="Your message" rows="4" required></textarea>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="muted">© Duco Hotel</div>
+    </footer>
+  </div>
+
+<script>
+document.getElementById('navToggleContact')?.addEventListener('click', ()=> {
+  const nav = document.getElementById('mainNavContact');
+  nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+});
+document.getElementById('themeToggleContact')?.addEventListener('change',(e)=>{
+  const page = document.getElementById('page');
+  if(e.target.checked) page.setAttribute('data-theme','dark'); else page.removeAttribute('data-theme');
+});
+document.getElementById('contactForm')?.addEventListener('submit', (e)=>{
+  e.preventDefault();
+  alert('Message sent (demo) — integrate backend to process.');
+});
+</script>
+</body>
+</html>

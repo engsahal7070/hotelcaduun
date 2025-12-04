@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Duco Hotel — Amenities</title>
+  <link rel="stylesheet" href="hotel.css" />
+</head>
+
+<body>
+  <div class="container" id="page">
+    <header>
+      <div class="brand">
+        <div class="logo">DH</div>
+        <div class="hotel-name">DUCO HOTEL</div>
+      </div>
+      <nav class="nav" id="mainNavAmenities">
+        <a href="hotel.html">Home</a>
+        <a href="room.html">Rooms</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="view.html">View</a>
+        <a href="contact.html">Contact</a>
+        <button class="btn" id="bookNowAmenities">Book Now</button>
+      </nav>
+      <button class="icon-btn mobile-toggle" id="navToggleAmenities">☰</button>
+      <div class="toggle">
+        <label for="themeToggleAmenities" class="small muted">Did you like it</label>
+        <input id="themeToggleAmenities" type="checkbox" />
+      </div>
+    </header>
+
+    <main>
+      <section class="page-title fade-up">
+        <h1>Hotel Amenities</h1>
+        <p class="muted">Enjoy comfort, relaxation and premium services.</p>
+      </section>
+
+      <div class="grid fade-up">
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHN3aW1taW5nJTIwcG9vbHxlbnwwfHwwfHx8MA%3D%3D"
+            alt="Pool" />
+          <h3>Outdoor Swimming Pool</h3>
+          <p>Enjoy a refreshing swim with a beautiful open-air design.</p>
+        </article>
+        <article class="card">
+          <img
+            src="https://media.istockphoto.com/id/1453969345/photo/people-near-buffet-table-with-food-indoors-closeup-brunch-setting.jpg?s=612x612&w=0&k=20&c=O_eXJm0AB1-Ed9zdCDoPlMcIopkLZWTmV7ly8JfWoRE="
+            alt="Breakfast" />
+          <h3>Free Breakfast</h3>
+          <p>Local and international dishes served every morning.</p>
+        </article>
+        <article class="card">
+          <img
+            src="https://images.unsplash.com/photo-1721394747060-7cfc57104f88?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Gym" />
+          <h3>Fitness Center</h3>
+          <p>Modern gym equipment available 24/7.</p>
+        </article>
+        <article class="card">
+          <img
+            src="https://media.istockphoto.com/id/112805524/photo/patio-area-with-tables-and-chairs.jpg?s=612x612&w=0&k=20&c=cWUlpttNwXF8MPkGLg-n0o2mn1QC34NoHgP64cBA1uc="
+            alt="Restaurant" />
+          <h3>Restaurant & Dining</h3>
+          <p>Fresh seafood, local cuisine and international meals.</p>
+        </article>
+        <article class="card">
+          <img
+            src="https://media.istockphoto.com/id/1253437763/photo/massage-therapist-giving-facial-massage-to-a-smiling-mid-adult-woman.jpg?s=612x612&w=0&k=20&c=e5cYhHrHOncYSQS1rJVJdzMAxG1zhM8G9ZVgKqOVe0Y="
+            alt="Spa" />
+          <h3>Spa & Wellness</h3>
+          <p>Relaxing massage, sauna and wellness packages.</p>
+        </article>
+        <article class="card">
+          <img
+            src="https://media.istockphoto.com/id/490688120/photo/free-wifi-symbol.jpg?s=612x612&w=0&k=20&c=db98673TEg4KBhIr8ZLEZaDSozGIk_Y9uMdCkdVRXcs="
+            alt="WiFi" />
+          <h3>Free High-Speed WiFi</h3>
+          <p>Available everywhere inside the hotel.</p>
+        </article>
+      </div>
+
+      <section class="section fade-up">
+        <h2>Additional Services</h2>
+        <ul class="muted">
+          <li>Airport pickup & drop-off</li>
+          <li>24/7 front desk assistance</li>
+          <li>Laundry & ironing service</li>
+          <li>Conference & meeting rooms</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="muted">© Duco Hotel</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('navToggleAmenities')?.addEventListener('click', () => {
+      const nav = document.getElementById('mainNavAmenities');
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+    });
+    document.getElementById('themeToggleAmenities')?.addEventListener('change', (e) => {
+      const page = document.getElementById('page');
+      if (e.target.checked) page.setAttribute('data-theme', 'dark'); else page.removeAttribute('data-theme');
+    });
+  </script>
+</body>
+
+</html>

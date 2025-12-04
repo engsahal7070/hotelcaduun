@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Duco Hotel — Rooms</title>
+  <link rel="stylesheet" href="hotel.css" />
+</head>
+
+<body>
+  <div class="container" id="page">
+    <header>
+      <div class="brand">
+        <div class="logo">DH</div>
+        <div class="hotel-name">DUCO HOTEL</div>
+      </div>
+      <nav class="nav" id="mainNavRooms">
+        <a href="hotel.html">Home</a>
+        <a href="room.html">Rooms</a>
+        <a href="amenities.html">Amenities</a>
+        <a href="view.html">View</a>
+        <a href="contact.html">Contact</a>
+        <button class="btn" id="bookNowRooms">Book Now</button>
+      </nav>
+      <button class="icon-btn mobile-toggle" id="navToggleRooms">☰</button>
+      <div class="toggle">
+        <label for="themeToggleRooms" class="small muted">Did you like it</label>
+        <input id="themeToggleRooms" type="checkbox" />
+      </div>
+    </header>
+
+    <main>
+      <section class="page-title">
+        <h1>Rooms & Suites</h1>
+        <p class="muted">Choose the perfect room for your stay.</p>
+      </section>
+
+      <div class="grid fade-up">
+        <article class="card">
+          <div class="room-img"
+            style="background-image:url('https://plus.unsplash.com/premium_photo-1661963657190-ecdd1ca794f9?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c3RhbmRhcmQlMjByb29tfGVufDB8fDB8fHww');">
+          </div>
+          <h3>Standard Room</h3>
+          <p>Cozy, comfortable and affordable.</p>
+        </article>
+        <article class="card">
+          <div class="room-img"
+            style="background-image:url('https://images.unsplash.com/photo-1729605411476-defbdab14c54?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZGVsdXhlJTIwcm9vbXxlbnwwfHwwfHx8MA%3D%3D');">
+          </div>
+          <h3>Deluxe Room</h3>
+          <p>Spacious with premium amenities and balcony.</p>
+        </article>
+        <article class="card">
+          <div class="room-img"
+            style="background-image:url('https://plus.unsplash.com/premium_photo-1661957292212-3dfdc45303ea?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZXhlY3V0aXZlJTIwcm9vbXxlbnwwfHwwfHx8MA%3D%3D');">
+          </div>
+          <h3>Executive Room</h3>
+          <p>Ideal for business travelers with a work desk.</p>
+        </article>
+        <article class="card">
+          <div class="room-img"
+            style="background-image:url('https://plus.unsplash.com/premium_photo-1661964402307-02267d1423f5?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c3VpdGV8ZW58MHx8MHx8fDA%3D');">
+          </div>
+          <h3>Suite</h3>
+          <p>Luxury suite with living area and premium view.</p>
+        </article>
+        <article class="card">
+          <div class="room-img"
+            style="background-image:url('https://plus.unsplash.com/premium_photo-1661884238187-1c274b3c3413?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cm95YWwlMjBzdWl0ZXxlbnwwfHwwfHx8MA%3D%3D');">
+          </div>
+          <h3>Royal Suite</h3>
+          <p>Private terrace, jacuzzi and exclusive services.</p>
+        </article>
+        <article class="card">
+          <div class="room-img"
+            style="background-image:url('https://images.unsplash.com/photo-1737517302831-e7b8a8eaa97c?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3VpdGV8ZW58MHx8MHx8fDA%3D');">
+          </div>
+          <h3>Family Room</h3>
+          <p>Large connecting rooms ideal for families.</p>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <div class="muted">© Duco Hotel</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('navToggleRooms')?.addEventListener('click', () => {
+      const nav = document.getElementById('mainNavRooms');
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+    });
+    document.getElementById('themeToggleRooms')?.addEventListener('change', (e) => {
+      const page = document.getElementById('page');
+      if (e.target.checked) page.setAttribute('data-theme', 'dark'); else page.removeAttribute('data-theme');
+    });
+  </script>
+</body>
+
+</html>
